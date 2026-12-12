@@ -35,7 +35,3 @@ SELECT
 FROM season_results sr
 JOIN drivers d USING(driver_id)
 ORDER BY sr.season_year;
-
-SELECT * FROM v_current_lineup;
-
-SELECT * FROM v_season_standings WHERE championship_pos = 1 ORDER BY season_year DESC
